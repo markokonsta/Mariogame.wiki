@@ -7,8 +7,7 @@ To create a three dimensional first person side scroller with FPS mechanics in t
 We both grew up playing Mario and are both avid fans of FPS games and thought it would be an interesting and challenging concept to combined the two.
 
 ## Languages
-* C# 
-* Swift
+* Java Script
 * Facebook / Twitter post integration (Points, Time, etc)
 
 ## Technology
@@ -29,7 +28,7 @@ We will learn the basics of making an FPS game and how to work the game engine â
 
 ## High-Level Learning & Action Outline
  * Brainstorm application functionality - 1 Week
- * Learn C# and possibly Swift - 4 Weeks
+ * Learn Java Script - 4 Weeks
  * Game Mock-Ups - 1 Week
  * Development - 6 Weeks
  * Testing and Fixing - 1 Week
